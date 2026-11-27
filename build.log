@@ -1,0 +1,825 @@
+git version 2.47.3
+CPU checks passed; Bun 1.4.4
+正在核对 tuneweave 源码版本...
+正克隆到 '/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4.prepare-a3afa053-36a2-4a23-80e0-a716b7a984a6'...
+注意：正在切换到 'b9f7a5a33a56eaa208c7ca08c5afe56f57aee657'。
+您正处于分离头指针状态。您可以查看、做试验性的修改及提交，并且您可以在切换
+回一个分支时，丢弃在此状态下所做的提交而不对分支造成影响。
+如果您想要通过创建分支来保留在此状态下所做的提交，您可以通过在 switch 命令
+中添加参数 -c 来实现（现在或稍后）。例如：
+git switch -c <新分支名>
+或者撤销此操作：
+git switch -
+通过将配置变量 advice.detachedHead 设置为 false 来关闭此建议
+正在本机构建 tuneweave 1.0.0-beta.4...
+首次准备 Rust/C/C++ 所需的私有编译环境...
+Fetch Shard Index for conda-forge/linux-64                                                      ⧖ Starting
+Fetch Shard Index for conda-forge/linux-64                                                ✔ Done (4.5 sec)
+Fetch Shard Index for conda-forge/noarch                                                        ⧖ Starting
+Fetch Shard Index for conda-forge/noarch                                                  ✔ Done (5.6 sec)
+Fetching and Parsing Packages' Shards                                                           ⧖ Starting
+Fetching and Parsing Packages' Shards                                                    ✔ Done (62.3 sec)
+Resolving Environment                                                                           ⧖ Starting
+Resolving Environment                                                                     ✔ Done (0.4 sec)
+Transaction
+Prefix: /home/stc214/tuneweave-build-20261127/native-build/toolchain/environment-ebb5280e63673340
+Updating specs:
+- rust>=1.95
+- c-compiler
+- cxx-compiler
+- sysroot_linux-64=2.28
+- clang
+- libclang
+- cmake
+- ninja
+- pkg-config
+- make
+- python
+- fontconfig
+- freetype
+- openssl
+- nodejs
+- perl
+- rust>=1.85
+- pip
+Package                                   Version  Build                   Channel          Size
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Install:
+────────────────────────────────────────────────────────────────────────────────────────────────────
++ _openmp_mutex                               4.5  20_gnu                  conda-forge      29kB
++ binutils                                 2.46.1  default_h4852527_103    conda-forge      35kB
++ binutils_impl_linux-64                   2.46.1  bootstrap_h59bd682_3    conda-forge       4MB
++ bzip2                                     1.0.8  hda65f42_10             conda-forge     258kB
++ c-ares                                   1.34.9  hebe6cf0_0              conda-forge     234kB
++ c-compiler                                2.0.0  ha29393d_1              conda-forge       7kB
++ ca-certificates                      2026.11.20  hbd8a1cb_0              conda-forge     124kB
++ clang                                    23.1.6  default_cfg_hc1e58b5_1  conda-forge      34kB
++ clang-23                                 23.1.6  default_h6a5aeb8_1      conda-forge     977kB
++ clang_impl_linux-64                      23.1.6  default_hffa44ab_1      conda-forge      34kB
++ cmake                                     4.5.1  h35f8eb4_1              conda-forge      27MB
++ compiler-rt                              23.1.6  ha770c72_0              conda-forge      17kB
++ compiler-rt23                            23.1.6  h7148c6a_0              conda-forge     117kB
++ compiler-rt23_linux-64                   23.1.6  h0e38de2_0              conda-forge      52MB
++ compiler-rt_linux-64                     23.1.6  ha770c72_0              conda-forge      17kB
++ conda-gcc-specs                          15.3.0  h8846f6e_7              conda-forge      33kB
++ cxx-compiler                              2.0.0  hdab9b82_1              conda-forge       7kB
++ fontconfig                               2.18.4  h4db4eae_0              conda-forge     298kB
++ freetype                                 2.14.3  ha770c72_2              conda-forge     175kB
++ gcc                                      15.3.0  hc6a0c74_7              conda-forge      30kB
++ gcc_impl_linux-64                        15.3.0  h6ad849d_7              conda-forge      84MB
++ gxx                                      15.3.0  hc6a0c74_7              conda-forge      29kB
++ gxx_impl_linux-64                        15.3.0  h90d9265_7              conda-forge      17MB
++ icu                                        79.1  py314hb486520_0         conda-forge      15MB
++ kernel-headers_linux-64                  4.18.0  he073ed8_9              conda-forge       1MB
++ keyutils                                  1.6.3  h7cc23a3_1              conda-forge     135kB
++ krb5                                     1.22.2  hbc21106_2              conda-forge       1MB
++ ld_impl_linux-64                         2.46.1  bootstrap_ha15bf96_3    conda-forge     745kB
++ libclang                                 23.1.6  default_hc7545c0_1      conda-forge      34kB
++ libclang-cpp23.1                         23.1.6  default_h4751824_1      conda-forge      25MB
++ libclang13                               23.1.6  default_h6a5aeb8_1      conda-forge      15MB
++ libcompiler-rt                           23.1.6  h7148c6a_0              conda-forge      10MB
++ libcurl                                  8.23.0  h4c5f8ca_1              conda-forge     507kB
++ libedit                            3.1.20260512  pl5321h373387f_0        conda-forge     136kB
++ libev                                      4.33  h280c20c_3              conda-forge      43kB
++ libexpat                                 2.11.0  hd2095e1_0              conda-forge      84kB
++ libffi                                    3.7.0  h81df57d_1              conda-forge      68kB
++ libfreetype                              2.14.3  ha770c72_2              conda-forge       8kB
++ libfreetype6                             2.14.3  h5e6c136_2              conda-forge     388kB
++ libgcc                                   16.2.0  ha9f2e26_7              conda-forge       1MB
++ libgcc-devel_linux-64                    15.3.0  h2b852eb_107            conda-forge       3MB
++ libgomp                                  16.2.0  he0feb66_7              conda-forge     641kB
++ libiconv                                   1.18  h0cb94f2_3              conda-forge     789kB
++ libllvm23                                23.1.6  h1f54d52_1              conda-forge      45MB
++ liblzma                                   5.8.3  hb03c661_1              conda-forge     113kB
++ libmpdec                                  4.0.0  hb03c661_2              conda-forge      93kB
++ libnghttp2                               1.71.0  hc5e5977_0              conda-forge     823kB
++ libpng                                   1.6.59  h922cc85_0              conda-forge     317kB
++ libpsl                                   0.23.1  h7fe8442_2              conda-forge      73kB
++ libsanitizer                             15.3.0  h54950a5_7              conda-forge       8MB
++ libsqlite                                3.54.1  hf739112_1              conda-forge     985kB
++ libssh2                                  1.11.1  h6154650_1              conda-forge     306kB
++ libstdcxx                                16.2.0  h934c35e_7              conda-forge       7MB
++ libstdcxx-devel_linux-64                 15.3.0  hb2c5482_107            conda-forge      21MB
++ libuuid                                  2.42.4  hcfc3c73_1              conda-forge      36kB
++ libuv                                    1.52.1  h280c20c_1              conda-forge     420kB
++ libxcrypt                                4.4.38  h280c20c_0              conda-forge     102kB
++ libxml2                                  2.15.4  he62e462_2              conda-forge      47kB
++ libxml2-16                               2.15.4  h8e18bcb_2              conda-forge     570kB
++ libzlib                                   1.3.2  h25fd6f3_3              conda-forge      64kB
++ llvm-openmp                              23.1.6  h7148c6a_0              conda-forge       6MB
++ make                                      4.4.1  h1114479_4              conda-forge     553kB
++ ncurses                                     6.6  hdb14827_1              conda-forge     911kB
++ ninja                                    1.13.2  h171cf75_1              conda-forge     187kB
++ nodejs                                  22.23.5  h7cdbfde_1              conda-forge      24MB
++ openssl                                   3.6.5  h781a0a9_0              conda-forge       3MB
++ perl                                     5.44.0  1_h7cc23a3_perl5        conda-forge      11MB
++ pip                                      26.2.2  pyh145f28c_2            conda-forge       1MB
++ pkg-config                               0.29.2  h1114479_1013           conda-forge     141kB
++ python                                   3.15.2  hbb36913_103_cp315      conda-forge      29MB
++ python_abi                                 3.15  9_cp315                 conda-forge       7kB
++ rhash                                     1.4.6  hb03c661_2              conda-forge     195kB
++ rust                                    1.100.0  h4b5dc2e_0              conda-forge     204MB
++ rust-std-x86_64-unknown-linux-gnu       1.100.0  h480d76f_0              conda-forge      41MB
++ sysroot_linux-64                           2.28  h4ee821c_9              conda-forge      24MB
++ tk                                       8.6.13  noxft_h1df4ec4_4        conda-forge       4MB
++ tzdata                                    2026e  h5d301ff_0              conda-forge     119kB
++ zstd                                      1.6.0  h5c3369b_0              conda-forge     507kB
+Summary:
+Install: 78 packages
+Total download: 697MB
+────────────────────────────────────────────────────────────────────────────────────────────────────
+warning  libmamba Security Warning: This transaction includes executing package scripts (pre/post-link/unlink) if present. These scripts can contain arbitrary code. Please ensure you trust the package sources.
+Transaction starting
+Linking llvm-openmp-23.1.6-h7148c6a_0
+Linking libzlib-1.3.2-h25fd6f3_3
+Linking libgomp-16.2.0-he0feb66_7
+Linking ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3
+Linking zstd-1.6.0-h5c3369b_0
+Linking _openmp_mutex-4.5-20_gnu
+Linking libgcc-16.2.0-ha9f2e26_7
+Linking libiconv-1.18-h0cb94f2_3
+Linking keyutils-1.6.3-h7cc23a3_1
+Linking rhash-1.4.6-hb03c661_2
+Linking libuv-1.52.1-h280c20c_1
+Linking bzip2-1.0.8-hda65f42_10
+Linking libffi-3.7.0-h81df57d_1
+Linking libmpdec-4.0.0-hb03c661_2
+Linking liblzma-5.8.3-hb03c661_1
+Linking tk-8.6.13-noxft_h1df4ec4_4
+Linking ncurses-6.6-hdb14827_1
+Linking libuuid-2.42.4-hcfc3c73_1
+Linking libpng-1.6.59-h922cc85_0
+Linking libev-4.33-h280c20c_3
+Linking libstdcxx-16.2.0-h934c35e_7
+Linking pkg-config-0.29.2-h1114479_1013
+Linking libxcrypt-4.4.38-h280c20c_0
+Linking make-4.4.1-h1114479_4
+Linking c-ares-1.34.9-hebe6cf0_0
+Linking libexpat-2.11.0-hd2095e1_0
+Linking libedit-3.1.20260512-pl5321h373387f_0
+Linking libfreetype6-2.14.3-h5e6c136_2
+Linking icu-79.1-py314hb486520_0
+Linking libsanitizer-15.3.0-h54950a5_7
+Linking ninja-1.13.2-h171cf75_1
+Linking libcompiler-rt-23.1.6-h7148c6a_0
+Linking perl-5.44.0-1_h7cc23a3_perl5
+Linking libfreetype-2.14.3-ha770c72_2
+Linking libxml2-16-2.15.4-h8e18bcb_2
+Linking libpsl-0.23.1-h7fe8442_2
+Linking libsqlite-3.54.1-hf739112_1
+Linking freetype-2.14.3-ha770c72_2
+Linking fontconfig-2.18.4-h4db4eae_0
+Linking libxml2-2.15.4-he62e462_2
+Linking libllvm23-23.1.6-h1f54d52_1
+Linking libclang-cpp23.1-23.1.6-default_h4751824_1
+Linking libclang13-23.1.6-default_h6a5aeb8_1
+Linking libclang-23.1.6-default_hc7545c0_1
+Linking compiler-rt23_linux-64-23.1.6-h0e38de2_0
+Linking rust-std-x86_64-unknown-linux-gnu-1.100.0-h480d76f_0
+Linking kernel-headers_linux-64-4.18.0-he073ed8_9
+Linking tzdata-2026e-h5d301ff_0
+Linking ca-certificates-2026.11.20-hbd8a1cb_0
+Linking libstdcxx-devel_linux-64-15.3.0-hb2c5482_107
+Linking libgcc-devel_linux-64-15.3.0-h2b852eb_107
+Linking python_abi-3.15-9_cp315
+Linking compiler-rt_linux-64-23.1.6-ha770c72_0
+Linking sysroot_linux-64-2.28-h4ee821c_9
+Linking compiler-rt23-23.1.6-h7148c6a_0
+Linking openssl-3.6.5-h781a0a9_0
+Linking binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3
+Linking compiler-rt-23.1.6-ha770c72_0
+Linking clang-23-23.1.6-default_h6a5aeb8_1
+Linking libssh2-1.11.1-h6154650_1
+Linking krb5-1.22.2-hbc21106_2
+Linking python-3.15.2-hbb36913_103_cp315
+Linking nodejs-22.23.5-h7cdbfde_1
+Linking libnghttp2-1.71.0-hc5e5977_0
+Linking binutils-2.46.1-default_h4852527_103
+Linking gcc_impl_linux-64-15.3.0-h6ad849d_7
+Linking clang_impl_linux-64-23.1.6-default_hffa44ab_1
+Linking libcurl-8.23.0-h4c5f8ca_1
+Linking conda-gcc-specs-15.3.0-h8846f6e_7
+Linking gxx_impl_linux-64-15.3.0-h90d9265_7
+Linking rust-1.100.0-h4b5dc2e_0
+Linking clang-23.1.6-default_cfg_hc1e58b5_1
+Linking cmake-4.5.1-h35f8eb4_1
+Linking gcc-15.3.0-hc6a0c74_7
+Linking gxx-15.3.0-hc6a0c74_7
+Linking c-compiler-2.0.0-ha29393d_1
+Linking cxx-compiler-2.0.0-hdab9b82_1
+Linking pip-26.2.2-pyh145f28c_2
+Transaction finished
+To activate this environment, use:
+micromamba activate /home/stc214/tuneweave-build-20261127/native-build/toolchain/environment-ebb5280e63673340
+Or to execute a single command in this environment, use:
+micromamba run -p /home/stc214/tuneweave-build-20261127/native-build/toolchain/environment-ebb5280e63673340 mycommand
+Updating crates.io index
+Downloading crates ...
+Downloaded block-buffer v0.12.1
+Downloaded zerofrom-derive v0.1.7
+Downloaded tower-service v0.3.3
+Downloaded adler2 v2.0.1
+Downloaded async-trait v0.1.92
+Downloaded tokio-stream v0.1.19
+Downloaded untrusted v0.9.0
+Downloaded yoke-derive v0.8.2
+Downloaded tinyvec_macros v0.1.1
+Downloaded untrusted v0.7.1
+Downloaded atomic-waker v1.1.2
+Downloaded byteorder-lite v0.1.0
+Downloaded cfg_aliases v0.2.2
+Downloaded alloc-stdlib v0.2.4
+Downloaded icu_provider v2.3.1
+Downloaded tokio-macros v2.7.2
+Downloaded tower-layer v0.3.3
+Downloaded tokio-tungstenite v0.30.0
+Downloaded tracing-core v0.1.36
+Downloaded alloc-no-stdlib v2.0.4
+Downloaded block-buffer v0.10.4
+Downloaded cfg-if v1.0.4
+Downloaded time-core v0.1.9
+Downloaded tracing-appender v0.2.5
+Downloaded yoke v0.8.3
+Downloaded zerofrom v0.1.8
+Downloaded tracing-log v0.2.0
+Downloaded tracing-serde v0.2.0
+Downloaded block-padding v0.3.3
+Downloaded time-macros v0.2.32
+Downloaded tower v0.5.3
+Downloaded tokio-rustls v0.26.5
+Downloaded color_quant v1.1.0
+Downloaded crypto-common v0.1.7
+Downloaded weezl v0.1.12
+Downloaded tracing-attributes v0.1.31
+Downloaded tungstenite v0.30.0
+Downloaded utf8_iter v1.0.4
+Downloaded unicode-ident v1.0.24
+Downloaded inout v0.1.4
+Downloaded tinyvec v1.13.2
+Downloaded compression-core v0.4.33
+Downloaded zune-core v0.4.12
+Downloaded autocfg v1.5.1
+Downloaded unicase v2.9.0
+Downloaded version_check v0.9.5
+Downloaded zerovec-derive v0.11.6
+Downloaded axum-core v0.5.6
+Downloaded idna_adapter v1.2.2
+Downloaded try-lock v0.2.5
+Downloaded want v0.3.1
+Downloaded zeroize v1.9.0
+Downloaded tinystr v0.8.4
+Downloaded inout v0.2.2
+Downloaded icu_properties v2.3.0
+Downloaded lru-slab v0.1.2
+Downloaded cpufeatures v0.3.1
+Downloaded matchers v0.2.0
+Downloaded multiversion_no_op v1.0.0
+Downloaded zmij v1.0.23
+Downloaded lofty_attr v0.12.0
+Downloaded lazy_static v1.5.0
+Downloaded md-5 v0.10.6
+Downloaded mime v0.3.17
+Downloaded multiversion-macros v0.8.0
+Downloaded jobserver v0.1.35
+Downloaded multiversion v0.8.0
+Downloaded num-conv v0.2.2
+Downloaded core_detect v1.0.0
+Downloaded writeable v0.6.4
+Downloaded multer v3.1.0
+Downloaded typenum v1.20.1
+Downloaded ipnet v2.12.2
+Downloaded lock_api v0.4.14
+Downloaded nu-ansi-term v0.50.3
+Downloaded cipher v0.4.4
+Downloaded cmake v0.1.58
+Downloaded itoa v1.0.18
+Downloaded num-integer v0.1.47
+Downloaded cbc v0.1.2
+Downloaded mime_guess v2.0.5
+Downloaded openssl-probe v0.2.1
+Downloaded percent-encoding v2.3.2
+Downloaded potential_utf v0.1.6
+Downloaded dunce v1.0.5
+Downloaded ogg_pager v0.7.2
+Downloaded powerfmt v0.2.0
+Downloaded matchit v0.8.4
+Downloaded errno v0.3.14
+Downloaded litemap v0.8.3
+Downloaded pkg-config v0.3.34
+Downloaded paste v1.0.15
+Downloaded pin-project-lite v0.2.17
+Downloaded quote v1.0.47
+Downloaded rand_pcg v0.10.2
+Downloaded log v0.4.34
+Downloaded zstd v0.14.3
+Downloaded bitflags v2.13.1
+Downloaded byteorder v1.5.0
+Downloaded crypto-common v0.2.2
+Downloaded lewton v0.10.2
+Downloaded num-traits v0.2.19
+Downloaded ogg v0.8.0
+Downloaded once_cell v1.21.4
+Downloaded quinn-udp v0.5.15
+Downloaded rand_core v0.10.1
+Downloaded miniz_oxide v0.8.9
+Downloaded miniz_oxide v0.9.1
+Downloaded url v2.5.8
+Downloaded ecb v0.1.2
+Downloaded form_urlencoded v1.2.2
+Downloaded tokio-util v0.7.19
+Downloaded mio v1.2.3
+Downloaded cpufeatures v0.2.17
+Downloaded futures-core v0.3.34
+Downloaded qrcode v0.14.1
+Downloaded compression-codecs v0.4.40
+Downloaded memchr v2.8.3
+Downloaded num-bigint v0.4.8
+Downloaded quinn v0.11.11
+Downloaded proc-macro2 v1.0.107
+Downloaded zstd-safe v8.2.0
+Downloaded idna v1.1.0
+Downloaded tower-http v0.6.11
+Downloaded bytemuck v1.25.2
+Downloaded rand v0.10.2
+Downloaded time v0.3.55
+Downloaded png v0.18.1
+Downloaded moxcms v0.7.11
+Downloaded chacha20 v0.10.2
+Downloaded tracing-subscriber v0.3.23
+Downloaded cipher v0.5.2
+Downloaded find-msvc-tools v0.1.12
+Downloaded aes v0.8.4
+Downloaded quinn-proto v0.11.17
+Downloaded lofty v0.24.0
+Downloaded displaydoc v0.2.7
+Downloaded fixedbitset v0.5.7
+Downloaded image v0.25.8
+Downloaded deranged v0.5.8
+Downloaded digest v0.10.7
+Downloaded tracing v0.1.44
+Downloaded digest v0.11.3
+Downloaded futures-sink v0.3.34
+Downloaded http-body v1.1.0
+Downloaded generic-array v0.14.7
+Downloaded hex v0.4.3
+Downloaded crc32fast v1.5.1
+Downloaded serde_json v1.0.151
+Downloaded serde_urlencoded v0.7.1
+Downloaded serde_path_to_error v0.1.20
+Downloaded rustix v1.1.4
+Downloaded regex-automata v0.4.18
+Downloaded futures-task v0.3.34
+Downloaded tokio v1.53.1
+Downloaded libc v0.2.189
+Downloaded pxfm v0.1.30
+Downloaded const-oid v0.10.2
+Downloaded crossbeam-utils v0.8.23
+Downloaded data-encoding v2.11.1
+Downloaded des v0.8.1
+Downloaded fs_extra v1.3.0
+Downloaded linux-raw-sys v0.12.1
+Downloaded spin v0.9.9
+Downloaded stable_deref_trait v1.2.1
+Downloaded serde_derive v1.0.229
+Downloaded shlex v2.0.1
+Downloaded signal-hook-registry v1.4.8
+Downloaded fs4 v1.1.0
+Downloaded fdeflate v0.3.7
+Downloaded syn v2.0.119
+Downloaded syn v3.0.5
+Downloaded slab v0.4.12
+Downloaded smallvec v1.16.0
+Downloaded futures-channel v0.3.34
+Downloaded bytes v1.12.1
+Downloaded sha1 v0.11.0
+Downloaded sharded-slab v0.1.7
+Downloaded socket2 v0.6.5
+Downloaded subtle v2.6.1
+Downloaded ryu v1.0.23
+Downloaded rustls-webpki v0.103.15
+Downloaded synstructure v0.13.2
+Downloaded symlink v0.1.0
+Downloaded thread_local v1.1.10
+Downloaded simd-adler32 v0.3.10
+Downloaded simdutf8 v0.1.5
+Downloaded serde_core v1.0.229
+Downloaded rumqttc v0.25.1
+Downloaded ring v0.17.14
+Downloaded httpdate v1.0.3
+Downloaded http-body-util v0.1.5
+Downloaded zune-jpeg v0.4.21
+Downloaded hyper-rustls v0.27.9
+Downloaded cc v1.4.5
+Downloaded gif v0.13.3
+Downloaded zerotrie v0.2.5
+Downloaded flume v0.11.1
+Downloaded getrandom v0.2.17
+Downloaded getrandom v0.4.3
+Downloaded httparse v1.10.1
+Downloaded hybrid-array v0.4.14
+Downloaded iana-time-zone v0.1.65
+Downloaded zerovec v0.11.8
+Downloaded flate2 v1.1.10
+Downloaded base64 v0.22.1
+Downloaded async-compression v0.4.45
+Downloaded claxon v0.4.3
+Downloaded crossbeam-channel v0.5.17
+Downloaded icu_collections v2.3.0
+Downloaded icu_normalizer_data v2.3.0
+Downloaded icu_locale_core v2.3.0
+Downloaded axum v0.8.9
+Downloaded http v1.5.0
+Downloaded hyper-util v0.1.20
+Downloaded brotli-decompressor v5.0.3
+Downloaded aho-corasick v1.1.5
+Downloaded zlib-rs v0.6.7
+Downloaded hyper v1.11.1
+Downloaded futures-util v0.3.34
+Downloaded aws-lc-rs v1.18.1
+Downloaded chrono v0.4.45
+Downloaded encoding_rs v0.8.40
+Downloaded icu_normalizer v2.3.0
+Downloaded brotli v8.0.4
+Downloaded zstd-sys v2.1.2+zstd.1.5.7
+Downloaded icu_properties_data v2.3.0
+Downloaded reqwest v0.13.4
+Downloaded scopeguard v1.2.0
+Downloaded rustc-hash v2.1.3
+Downloaded sync_wrapper v1.0.2
+Downloaded target-features v0.1.6
+Downloaded thiserror-impl v2.0.20
+Downloaded rustls-native-certs v0.8.4
+Downloaded rustversion v1.0.23
+Downloaded thiserror v2.0.20
+Downloaded rustls-pki-types v1.15.1
+Downloaded rustls-platform-verifier v0.7.0
+Downloaded serde v1.0.229
+Downloaded regex-syntax v0.8.11
+Downloaded rustls v0.23.44
+Downloaded aws-lc-sys v0.45.0
+Compiling proc-macro2 v1.0.107
+Compiling quote v1.0.47
+Compiling unicode-ident v1.0.24
+Compiling libc v0.2.189
+Compiling syn v3.0.5
+Compiling syn v2.0.119
+Compiling cfg-if v1.0.4
+Compiling jobserver v0.1.35
+Compiling shlex v2.0.1
+Compiling typenum v1.20.1
+Compiling find-msvc-tools v0.1.12
+Compiling cc v1.4.5
+Compiling pin-project-lite v0.2.17
+Compiling bytes v1.12.1
+Compiling synstructure v0.13.2
+Compiling itoa v1.0.18
+Compiling futures-core v0.3.34
+Compiling pkg-config v0.3.34
+Compiling version_check v0.9.5
+Compiling zerofrom-derive v0.1.7
+Compiling yoke-derive v0.8.2
+Compiling stable_deref_trait v1.2.1
+Compiling zerofrom v0.1.8
+Compiling errno v0.3.14
+Compiling yoke v0.8.3
+Compiling signal-hook-registry v1.4.8
+Compiling mio v1.2.3
+Compiling socket2 v0.6.5
+Compiling zerovec-derive v0.11.6
+Compiling tokio-macros v2.7.2
+Compiling once_cell v1.21.4
+Compiling tokio v1.53.1
+Compiling zerovec v0.11.8
+Compiling generic-array v0.14.7
+Compiling displaydoc v0.2.7
+Compiling smallvec v1.16.0
+Compiling zeroize v1.9.0
+Compiling http v1.5.0
+Compiling cmake v0.1.58
+Compiling serde_core v1.0.229
+Compiling fs_extra v1.3.0
+Compiling dunce v1.0.5
+Compiling futures-sink v0.3.34
+Compiling aws-lc-sys v0.45.0
+Compiling tinystr v0.8.4
+Compiling tracing-core v0.1.36
+Compiling hybrid-array v0.4.14
+Compiling litemap v0.8.3
+Compiling writeable v0.6.4
+Compiling slab v0.4.12
+Compiling memchr v2.8.3
+Compiling httparse v1.10.1
+Compiling simd-adler32 v0.3.10
+Compiling futures-task v0.3.34
+Compiling futures-util v0.3.34
+Compiling icu_locale_core v2.3.0
+Compiling zerotrie v0.2.5
+Compiling potential_utf v0.1.6
+Compiling log v0.4.34
+Compiling percent-encoding v2.3.2
+Compiling aws-lc-rs v1.18.1
+Compiling icu_normalizer_data v2.3.0
+Compiling adler2 v2.0.1
+Compiling autocfg v1.5.1
+Compiling utf8_iter v1.0.4
+Compiling crc32fast v1.5.1
+Compiling serde v1.0.229
+Compiling icu_properties_data v2.3.0
+Compiling icu_collections v2.3.0
+Compiling num-traits v0.2.19
+Compiling icu_provider v2.3.1
+Compiling http-body v1.1.0
+Compiling tracing-attributes v0.1.31
+Compiling serde_derive v1.0.229
+Compiling zmij v1.0.23
+Compiling tracing v0.1.44
+Compiling miniz_oxide v0.9.1
+Compiling crypto-common v0.2.2
+Compiling block-buffer v0.12.1
+Compiling crypto-common v0.1.7
+Compiling rustls-pki-types v1.15.1
+Compiling thiserror v2.0.20
+Compiling tower-service v0.3.3
+Compiling serde_json v1.0.151
+Compiling untrusted v0.9.0
+Compiling untrusted v0.7.1
+Compiling alloc-no-stdlib v2.0.4
+Compiling bitflags v2.13.1
+Compiling alloc-stdlib v0.2.4
+Compiling flate2 v1.1.10
+Compiling icu_properties v2.3.0
+Compiling icu_normalizer v2.3.0
+Compiling form_urlencoded v1.2.2
+Compiling thiserror-impl v2.0.20
+Compiling rustls v0.23.44
+Compiling try-lock v0.2.5
+Compiling want v0.3.1
+Compiling idna_adapter v1.2.2
+Compiling brotli-decompressor v5.0.3
+Compiling inout v0.2.2
+Compiling block-padding v0.3.3
+Compiling sync_wrapper v1.0.2
+Compiling futures-channel v0.3.34
+Compiling tower-layer v0.3.3
+Compiling getrandom v0.4.3
+Compiling subtle v2.6.1
+Compiling mime v0.3.17
+Compiling atomic-waker v1.1.2
+Compiling base64 v0.22.1
+Compiling cpufeatures v0.3.1
+Compiling httpdate v1.0.3
+Compiling rand_core v0.10.1
+Compiling hyper v1.11.1
+Compiling inout v0.1.4
+Compiling cipher v0.5.2
+Compiling brotli v8.0.4
+Compiling idna v1.1.0
+Compiling http-body-util v0.1.5
+Compiling ipnet v2.12.2
+Compiling target-features v0.1.6
+Compiling unicase v2.9.0
+Compiling compression-core v0.4.33
+Compiling rustix v1.1.4
+Compiling compression-codecs v0.4.40
+Compiling mime_guess v2.0.5
+Compiling hyper-util v0.1.20
+Compiling url v2.5.8
+Compiling chacha20 v0.10.2
+Compiling cipher v0.4.4
+Compiling tower v0.5.3
+Compiling tokio-util v0.7.19
+Compiling ryu v1.0.23
+Compiling openssl-probe v0.2.1
+Compiling linux-raw-sys v0.12.1
+Compiling rustls-native-certs v0.8.4
+Compiling serde_urlencoded v0.7.1
+Compiling rand v0.10.2
+Compiling async-compression v0.4.45
+Compiling block-buffer v0.10.4
+Compiling scopeguard v1.2.0
+Compiling rustversion v1.0.23
+Compiling digest v0.10.7
+Compiling tower-http v0.6.11
+Compiling fs4 v1.1.0
+Compiling async-trait v0.1.92
+Compiling const-oid v0.10.2
+Compiling hex v0.4.3
+Compiling tuneweave-core v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-core)
+Compiling digest v0.11.3
+Compiling md-5 v0.10.6
+Compiling num-integer v0.1.47
+Compiling num-bigint v0.4.8
+Compiling encoding_rs v0.8.40
+Compiling multiversion-macros v0.8.0
+Compiling sha1 v0.11.0
+Compiling lock_api v0.4.14
+Compiling zstd-sys v2.1.2+zstd.1.5.7
+Compiling cpufeatures v0.2.17
+Compiling byteorder v1.5.0
+Compiling aes v0.8.4
+Compiling spin v0.9.9
+Compiling multiversion v0.8.0
+Compiling multiversion_no_op v1.0.0
+Compiling simdutf8 v0.1.5
+Compiling core_detect v1.0.0
+Compiling data-encoding v2.11.1
+Compiling iana-time-zone v0.1.65
+Compiling chrono v0.4.45
+Compiling miniz_oxide v0.8.9
+Compiling fdeflate v0.3.7
+Compiling crossbeam-utils v0.8.23
+Compiling regex-syntax v0.8.11
+Compiling zune-core v0.4.12
+Compiling pxfm v0.1.30
+Compiling zstd-safe v8.2.0
+Compiling qrcode v0.14.1
+Compiling paste v1.0.15
+Compiling weezl v0.1.12
+Compiling color_quant v1.1.0
+Compiling gif v0.13.3
+Compiling moxcms v0.7.11
+Compiling rustls-webpki v0.103.15
+Compiling tokio-rustls v0.26.5
+Compiling hyper-rustls v0.27.9
+Compiling rustls-platform-verifier v0.7.0
+Compiling reqwest v0.13.4
+Compiling zune-jpeg v0.4.21
+Compiling regex-automata v0.4.18
+Compiling png v0.18.1
+Compiling cbc v0.1.2
+Compiling multer v3.1.0
+Compiling ring v0.17.14
+Compiling bytemuck v1.25.2
+Compiling tinyvec_macros v0.1.1
+Compiling lazy_static v1.5.0
+Compiling byteorder-lite v0.1.0
+Compiling image v0.25.8
+Compiling sharded-slab v0.1.7
+Compiling tinyvec v1.13.2
+Compiling matchers v0.2.0
+Compiling tungstenite v0.30.0
+Compiling flume v0.11.1
+Compiling ogg_pager v0.7.2
+Compiling ogg v0.8.0
+Compiling ecb v0.1.2
+Compiling tracing-serde v0.2.0
+Compiling tracing-log v0.2.0
+Compiling tokio-stream v0.1.19
+Compiling getrandom v0.2.17
+Compiling lofty_attr v0.12.0
+Compiling thread_local v1.1.10
+Compiling fixedbitset v0.5.7
+Compiling time-core v0.1.9
+Compiling nu-ansi-term v0.50.3
+Compiling deranged v0.5.8
+Compiling num-conv v0.2.2
+Compiling powerfmt v0.2.0
+Compiling tracing-subscriber v0.3.23
+Compiling time v0.3.55
+Compiling lofty v0.24.0
+Compiling rumqttc v0.25.1
+Compiling lewton v0.10.2
+Compiling tokio-tungstenite v0.30.0
+Compiling crossbeam-channel v0.5.17
+Compiling zstd v0.14.3
+Compiling des v0.8.1
+Compiling axum-core v0.5.6
+Compiling serde_path_to_error v0.1.20
+Compiling claxon v0.4.3
+Compiling matchit v0.8.4
+Compiling symlink v0.1.0
+Compiling tracing-appender v0.2.5
+Compiling axum v0.8.9
+Compiling tuneweave-provider-migu v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-migu)
+Compiling tuneweave-provider-netease v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-netease)
+Compiling tuneweave-provider-qq v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-qq)
+Compiling tuneweave-provider-kuwo v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-kuwo)
+Compiling tuneweave-provider-soda v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-soda)
+Compiling tuneweave-provider-kugou v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-kugou)
+Compiling tuneweave-provider-bilibili v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-bilibili)
+Compiling tuneweave-server v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-server)
+Finished `release` profile [optimized] target(s) in 8m 39s
+正在验证 tuneweave 本机构建...
+Compiling libc v0.2.189
+Compiling zerofrom v0.1.8
+Compiling stable_deref_trait v1.2.1
+Compiling yoke v0.8.3
+Compiling pin-project-lite v0.2.17
+Compiling zerovec v0.11.8
+Compiling bytes v1.12.1
+Compiling errno v0.3.14
+Compiling futures-core v0.3.34
+Compiling itoa v1.0.18
+Compiling signal-hook-registry v1.4.8
+Compiling tinystr v0.8.4
+Compiling socket2 v0.6.5
+Compiling mio v1.2.3
+Compiling cfg-if v1.0.4
+Compiling litemap v0.8.3
+Compiling smallvec v1.16.0
+Compiling writeable v0.6.4
+Compiling tokio v1.53.1
+Compiling icu_locale_core v2.3.0
+Compiling zerotrie v0.2.5
+Compiling potential_utf v0.1.6
+Compiling zeroize v1.9.0
+Compiling once_cell v1.21.4
+Compiling utf8_iter v1.0.4
+Compiling icu_collections v2.3.0
+Compiling icu_provider v2.3.1
+Compiling percent-encoding v2.3.2
+Compiling icu_normalizer_data v2.3.0
+Compiling icu_properties_data v2.3.0
+Compiling rustls-pki-types v1.15.1
+Compiling aws-lc-sys v0.45.0
+Compiling http v1.5.0
+Compiling serde_core v1.0.229
+Compiling alloc-no-stdlib v2.0.4
+Compiling untrusted v0.7.1
+Compiling crc32fast v1.5.1
+Compiling aws-lc-rs v1.18.1
+Compiling alloc-stdlib v0.2.4
+Compiling http-body v1.1.0
+Compiling icu_properties v2.3.0
+Compiling icu_normalizer v2.3.0
+Compiling slab v0.4.12
+Compiling adler2 v2.0.1
+Compiling simd-adler32 v0.3.10
+Compiling futures-task v0.3.34
+Compiling memchr v2.8.3
+Compiling untrusted v0.9.0
+Compiling rustls-webpki v0.103.15
+Compiling futures-util v0.3.34
+Compiling idna_adapter v1.2.2
+Compiling miniz_oxide v0.9.1
+Compiling brotli-decompressor v5.0.3
+Compiling form_urlencoded v1.2.2
+Compiling tracing-core v0.1.36
+Compiling typenum v1.20.1
+Compiling subtle v2.6.1
+Compiling bitflags v2.13.1
+Compiling tower-service v0.3.3
+Compiling try-lock v0.2.5
+Compiling want v0.3.1
+Compiling num-traits v0.2.19
+Compiling rustls v0.23.44
+Compiling generic-array v0.14.7
+Compiling tracing v0.1.44
+Compiling flate2 v1.1.10
+Compiling brotli v8.0.4
+Compiling httparse v1.10.1
+Compiling idna v1.1.0
+Compiling futures-channel v0.3.34
+Compiling compression-core v0.4.33
+Compiling serde_json v1.0.151
+Compiling base64 v0.22.1
+Compiling atomic-waker v1.1.2
+Compiling hyper v1.11.1
+Compiling compression-codecs v0.4.40
+Compiling serde v1.0.229
+Compiling url v2.5.8
+Compiling zmij v1.0.23
+Compiling sync_wrapper v1.0.2
+Compiling futures-sink v0.3.34
+Compiling ipnet v2.12.2
+Compiling linux-raw-sys v0.12.1
+Compiling tower-layer v0.3.3
+Compiling openssl-probe v0.2.1
+Compiling rand_core v0.10.1
+Compiling rustls-native-certs v0.8.4
+Compiling rustix v1.1.4
+Compiling tower v0.5.3
+Compiling hyper-util v0.1.20
+Compiling tokio-util v0.7.19
+Compiling async-compression v0.4.45
+Compiling tokio-rustls v0.26.5
+Compiling crypto-common v0.1.7
+Compiling block-buffer v0.10.4
+Compiling http-body-util v0.1.5
+Compiling log v0.4.34
+Compiling ryu v1.0.23
+Compiling cpufeatures v0.3.1
+Compiling chacha20 v0.10.2
+Compiling serde_urlencoded v0.7.1
+Compiling tower-http v0.6.11
+Compiling rustls-platform-verifier v0.7.0
+Compiling thiserror v2.0.20
+Compiling digest v0.10.7
+Compiling hyper-rustls v0.27.9
+Compiling num-integer v0.1.47
+Compiling fs4 v1.1.0
+Compiling getrandom v0.4.3
+Compiling hex v0.4.3
+Compiling rand v0.10.2
+Compiling tuneweave-core v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-core)
+Compiling num-bigint v0.4.8
+Compiling reqwest v0.13.4
+Compiling md-5 v0.10.6
+Compiling qrcode v0.14.1
+Compiling tuneweave-provider-bilibili v1.0.0-beta.4 (/home/stc214/tuneweave-build-20261127/native-build/sources/tuneweave/1.0.0-beta.4/crates/tuneweave-provider-bilibili)
+Finished `release` profile [optimized] target(s) in 38.47s
+Running tests/lotus_native_cpu.rs (/home/stc214/tuneweave-build-20261127/native-build/targets/tuneweave/release/build/tuneweave-provider-bilibili/fe0c6320070d5e75/out/lotus_native_cpu-fe0c6320070d5e75)
+running 1 test
+test native_cpu_known_vectors ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+ARTIFACT=/home/stc214/tuneweave-build-20261127/native-build/artifacts/tuneweave/59fcebc9561013542f0feed0f8a7e9edbae09dfce8571129f2e453079763923c/binary
